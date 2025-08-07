@@ -1,0 +1,17 @@
+body{
+    
+        background-color: rgb(211, 195, 132);
+        /* font-family: Georgia, serif; */
+}
+h2{
+    background-color: azure;
+}
+marquee{
+ background-color: rgb(162, 236, 118);
+ font-size: larger;
+}
+mark{
+    background-color: floralwhite;
+}
+
+
